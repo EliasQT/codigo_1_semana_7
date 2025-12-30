@@ -1,0 +1,23 @@
+Instala las dependencias:
+
+[instrucciones para instalar dependencias]
+
+Configura la base de datos:
+
+[Instrucciones adicionales para la configuración, si aplica.]
+
+Uso
+Instrucciones sobre cómo iniciar la aplicación.
+Ejemplos de comandos o configuraciones necesarias para su uso.
+
+Contribuciones
+Las contribuciones son bienvenidas. Si deseas colaborar, sigue estos pasos:
+
+Fork el repositorio.
+Crea una nueva rama (git checkout -b feature/nuevaCaracteristica).
+Realiza los cambios y haz commit (git commit -m 'Agregando nueva característica').
+Push a la rama (git push origin feature/nuevaCaracteristica).
+Abre una Pull Request.
+
+
+
